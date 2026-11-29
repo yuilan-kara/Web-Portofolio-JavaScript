@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap">
+</head>
+
+<body>
+    <header class="navbar-container">
+        <nav>
+            <div class="navbar-menu">
+                <table>
+                    <tr>
+                        <th><a href="#profil">PROFIL</a></th>
+                        <th><a href="#skill">SKILL</a></th>
+                        <th><a href="#projek">PROJEK</a></th>
+                        <th><a href="#kontak">KONTAK</a></th>
+                    </tr>
+                </table>
+            </div>
+        </nav>
+        <div class="navbar-hello">
+            <h1 id="profil">HELLO, I'M</h1>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="judul-profil">
+                <h3>TENTANG SAYA</h3>
+            </div>
+            <div class="container">
+                <div class="teks-profil">
+                    <h1>Yuliana Eka Fitria</h1>
+                    <h5>Curious mind, endless possibilities.</h5>
+                    <p>Halo! Nama aku Yuliana Eka Fitria, Mahasiswa Sistem Informasi
+                        di UIN Syarif Hidaytullah Jakarta. Aku memiliki ketertarikan pada bidang teknologi, komputer dan
+                        pembuatan juga pengembangan
+                        website. Aku senang mengeksplorasi banyak hal agar tidak terjebak di rutinitas yang
+                        sama.
+                    </p>
+                    <p>Aku percaya kalo setiap proses belajar dan pengalaman itu merupakan kesempatan untuk
+                        mengembangkan kemampuan aku, menambah wawasan, dan menjadi pribadi yang lebih baik untuk
+                        kedepannya.
+                    </p>
+
+                </div>
+                <img src="foto1.jpeg" alt="">
+            </div>
+        </section>
+
+        <section id="skill">
+            <div class="skill-container">
+                <h3>SKILL</h3>
+            </div>
+            <div class="tabel-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>NO</th>
+                            <th>NAMA</th>
+                            <th>Tingkat Kemahiran <br> (Basic/Intermediate/Advance)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>HTML</td>
+                            <td>Basic</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>CSS</td>
+                            <td>Basic</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>PHP</td>
+                            <td>Basic</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>MySQL</td>
+                            <td>Basic</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projek">
+            <div class="projek-judul">
+                <h3>PROJEK</h3>
+            </div>
+
+            <div class="projek-container">
+                <div class="card">
+                    <img src="projek1.jpeg" alt="">
+                    <h3>Projek 1</h3>
+                    <p>Menghubungkan Github</p>
+                    <a href="projek1_menghubungkan_github.html" class="btn-proyek">Lihat Proyek</a>
+                </div>
+                <div class="card">
+                    <img src="projek2.jpeg" alt="">
+                    <h3>Projek 2</h3>
+                    <p>Membuat Website Portofolio</p>
+                    <a href="web portofolio/index.html" class="btn-proyek">Lihat Proyek</a>
+                </div>
+                <div class="card">
+                    <img src="projek3.jpeg" alt="">
+                    <h3>Projek 3</h3>
+                    <p>Mengubah tampilan website menjadi lebih menarik menggunakan css</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak">
+            <form action="GET">
+                <div class="judul-kontak">
+                    <h3>HUBUNGI SAYA</h3>
+                </div>
+
+                <div class="isi-kontak">
+                    <div class="nama-kontak">
+                        <label for="nama">Nama :</label>
+                        <input type="text" placeholder="Masukkan Nama Anda" required>
+                    </div>
+                    <div class="email-kontak">
+                        <label for="email">Email :</label>
+                        <input type="email" name="" id="" placeholder="Masukkan Email Anda" required>
+                    </div>
+                    <div class="pesan-kontak">
+                        <label for="Pesan">Pesan :</label>
+                        <textarea name="pesan" id="" placeholder="Masukkan Pesan Anda" required></textarea>
+                    </div>
+                </div>
+                <br>
+
+                <button type="submit" class="btn-submit">KIRIM</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-kontak">
+            <p>anaekafitrr@gmail.com</p>
+            <p>Sistem Informasi</p>
+        </div>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 Portofolio Hitlab. Yuliana Eka Fitria.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
